@@ -1,18 +1,23 @@
 // ===== COUNTDOWN MODULE =====
-import { launchAutoFireworks } from './animations.js';
 
 /**
  * Initialize and start the countdown timer
  */
 export function initCountdown() {
-    const targetDate = new Date('January 1, 2026 00:00:00').getTime();
+    const targetDate = new Date('January 1, 2027 00:00:00').getTime();
+    let intervalId = null;
+    let hasCelebrated = false;
 
     function updateCountdown() {
         const now = new Date().getTime();
         const distance = targetDate - now;
 
         if (distance < 0) {
-            showNewYearCelebration();
+            if (intervalId) clearInterval(intervalId);
+            if (!hasCelebrated) {
+                hasCelebrated = true;
+                showNewYearCelebration();
+            }
             return;
         }
 
@@ -42,7 +47,7 @@ export function initCountdown() {
     }
 
     updateCountdown();
-    setInterval(updateCountdown, 1000);
+    intervalId = setInterval(updateCountdown, 1000);
 }
 
 /**
@@ -89,19 +94,45 @@ function showNewYearCelebration() {
 
     if (heroTitle) {
         heroTitle.innerHTML = `
-            <span class="year-new" style="font-size: 1.2em;">🎉 HAPPY 2026! 🎉</span>
+            <span class="year-new" style="font-size: 1.2em;">🎉 HAPPY 2027! 🎉</span>
         `;
     }
 
     if (countdownDisplay) {
         countdownDisplay.innerHTML = `
             <h2 style="font-size: 3rem; text-align: center; width: 100%;">
-                🎊 Welcome to 2026! 🎊
+                🎊 Welcome to 2027! 🎊
             </h2>
         `;
     }
 
-    launchAutoFireworks();
+    // Celebratory confetti (no fireworks)
+    if (typeof confetti === 'function') {
+        const duration = 3000;
+        const end = Date.now() + duration;
+        const colors = ['#667eea', '#764ba2', '#f093fb', '#00f2fe'];
+
+        (function frame() {
+            confetti({
+                particleCount: 4,
+                angle: 60,
+                spread: 60,
+                origin: { x: 0 },
+                colors
+            });
+            confetti({
+                particleCount: 4,
+                angle: 120,
+                spread: 60,
+                origin: { x: 1 },
+                colors
+            });
+
+            if (Date.now() < end) {
+                requestAnimationFrame(frame);
+            }
+        })();
+    }
 }
 
 /**

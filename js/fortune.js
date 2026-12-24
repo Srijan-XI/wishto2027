@@ -1,14 +1,14 @@
 // Fortune Teller Logic
 
 const fortunes = [
-    "2026 will be a transformative year filled with unexpected opportunities and personal growth.",
+    "2027 will be a transformative year filled with unexpected opportunities and personal growth.",
     "This year brings harmony and balance. Your patience will be rewarded with success.",
-    "Adventure awaits! 2026 is your year to explore new horizons and embrace change.",
+    "Adventure awaits! 2027 is your year to explore new horizons and embrace change.",
     "Focus on relationships this year. Deep connections will bring joy and fulfillment.",
-    "Your creative energy will peak in 2026. Express yourself and watch magic happen.",
+    "Your creative energy will peak in 2027. Express yourself and watch magic happen.",
     "Financial success is on the horizon. Smart decisions will lead to prosperity.",
     "Health and wellness take center stage. Prioritize self-care for a vibrant year.",
-    "2026 brings career breakthroughs. Your hard work will finally pay off spectacularly.",
+    "2027 brings career breakthroughs. Your hard work will finally pay off spectacularly.",
     "Spiritual awakening awaits. This year will deepen your understanding of yourself.",
     "Leadership opportunities will present themselves. Step up and shine brightly."
 ];
@@ -244,7 +244,7 @@ function updateClockDisplay(clockId, currentTime, offset) {
 
 // Update celebration status based on current time
 function updateCelebrationStatus(statusElement, currentTime, offset) {
-    const targetDate = new Date('2026-01-01T00:00:00');
+    const targetDate = new Date('2027-01-01T00:00:00');
     const utcTime = currentTime.getTime();
     const targetUTC = targetDate.getTime() - (offset * 3600000);
 

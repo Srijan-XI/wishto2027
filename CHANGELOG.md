@@ -1,6 +1,18 @@
-# Changelog - New Year 2026 Project
+# Changelog - New Year 2027 Project
 
 All notable changes to this project will be documented in this file.
+
+## [3.0.0] - 2026-12-24
+
+### ✨ Major Updates
+
+- **NEW**: Added `pages/2026.html` — a 2026 Year in Review covering world events, science & technology, climate, sports, and a timeline.
+- **UPDATED**: Site updated from 2026 to 2027 — countdown target (January 1, 2027), hero, titles, meta, wishes, resolutions, timeline, footer, and console messages.
+- **UPDATED**: Fortune Teller page, world clock target, and prediction copy now reference 2027.
+- **UPDATED**: localStorage keys for wishes and resolutions now use 2027.
+- **ADDED**: Navigation links to the 2026 Events page across the site; fixed relative navigation and favicon paths.
+- **REMOVED**: Fireworks animations — removed the `#fireworks` canvas, the Canvas fireworks engine from `animations.js`, the "Start Fireworks" / "Launch Animation" buttons, and related CSS.
+- **FIXED**: Random resolution button initializes correctly; countdown celebration triggers only once; 2025 Tech navigation path corrected.
 
 ## [2.0.1] - 2025-12-30
 

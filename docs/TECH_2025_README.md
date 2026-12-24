@@ -83,7 +83,7 @@ Introduction to 2025's technological landscape with stunning hero image and over
 - CBDCs & Blockchain
 - AI-Powered Education
 
-### 8. Looking Forward to 2026
+### 8. Looking Forward to 2027
 - AGI Development
 - Quantum Advantage
 - Neural Interfaces
@@ -192,7 +192,7 @@ Small:     < 480px    (Optimized mobile)
 
 ## 🔗 Navigation
 
-The page is accessible from the main New Year 2026 site:
+The page is accessible from the main New Year 2027 site:
 - **Main Menu**: "🚀 2025 Tech" link added
 - **Back to Home**: CTA button at bottom
 - **Smooth Scrolling**: Between sections
@@ -243,7 +243,7 @@ This page follows the same MIT License as the main project.
 **Created by**: srijan-xi  
 **Portfolio**: [srijanxi.netlify.app](https://srijanxi.netlify.app/)  
 **GitHub**: [@Srijan-XI](https://github.com/Srijan-XI)  
-**Main Project**: [wishto2026](https://github.com/Srijan-XI/wishto2026)
+**Main Project**: [wishto2027](https://github.com/Srijan-XI/wishto2027)
 
 ## 🙏 Acknowledgments
 

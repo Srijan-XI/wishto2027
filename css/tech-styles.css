@@ -36,7 +36,7 @@
 
 .tech-year {
     font-size: 5rem;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 50%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -47,7 +47,7 @@
 .tech-headline {
     font-size: 3.5rem;
     color: #fff;
-    text-shadow: 0 0 30px rgba(102, 126, 234, 0.5);
+    text-shadow: 0 0 30px rgba(139, 123, 255, 0.5);
 }
 
 .tech-hero-subtitle {
@@ -79,7 +79,7 @@
     position: relative;
     border-radius: 24px;
     overflow: hidden;
-    box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 20px 60px rgba(139, 123, 255, 0.3);
 }
 
 .tech-hero-image img {
@@ -97,16 +97,95 @@
 .image-glow {
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at center, rgba(102, 126, 234, 0.2), transparent 70%);
+    background: radial-gradient(circle at center, rgba(139, 123, 255, 0.2), transparent 70%);
     pointer-events: none;
+}
+
+/* Year in Review Hero Visual */
+.year-review-visual {
+    position: relative;
+    padding: 3rem 2rem;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.25), rgba(181, 108, 255, 0.25), rgba(240, 143, 224, 0.18));
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 60px rgba(139, 123, 255, 0.3);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    overflow: hidden;
+}
+
+.year-review-visual::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 20%, rgba(246, 211, 101, 0.18), transparent 60%);
+    pointer-events: none;
+}
+
+.year-review-visual .visual-year {
+    position: relative;
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(5rem, 9vw, 8rem);
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(135deg, #9b86ff 0%, #f08fe0 50%, #ffe1a0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+}
+
+.year-review-visual .visual-tagline {
+    position: relative;
+    margin-top: 0.75rem;
+    font-size: 1.05rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.visual-highlights {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+    margin-top: 2rem;
+}
+
+.visual-highlight {
+    padding: 1rem 0.75rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all var(--transition-normal);
+}
+
+.visual-highlight:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(139, 123, 255, 0.4);
+}
+
+.visual-highlight .vh-icon {
+    display: block;
+    font-size: 1.6rem;
+    margin-bottom: 0.35rem;
+}
+
+.visual-highlight .vh-label {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 /* Tech Stats Section */
 .tech-stats-section {
     padding: 60px 2rem;
-    background: rgba(102, 126, 234, 0.05);
-    border-top: 1px solid rgba(102, 126, 234, 0.1);
-    border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+    background: rgba(139, 123, 255, 0.05);
+    border-top: 1px solid rgba(139, 123, 255, 0.1);
+    border-bottom: 1px solid rgba(139, 123, 255, 0.1);
 }
 
 /* Tech Update Section */
@@ -116,7 +195,7 @@
 }
 
 .tech-update-section.alt-bg {
-    background: rgba(102, 126, 234, 0.03);
+    background: rgba(139, 123, 255, 0.03);
 }
 
 .tech-content-grid {
@@ -147,7 +226,7 @@
     display: block;
     border-radius: 24px;
     transition: transform 0.5s ease;
-    box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 20px 60px rgba(139, 123, 255, 0.3);
 }
 
 .tech-image-container:hover .tech-feature-img {
@@ -157,7 +236,7 @@
 .image-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1), rgba(181, 108, 255, 0.1));
     pointer-events: none;
     opacity: 0;
     transition: opacity 0.3s ease;
@@ -199,14 +278,14 @@
 .tech-item:hover {
     transform: translateX(10px);
     background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(102, 126, 234, 0.3);
-    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+    border-color: rgba(139, 123, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(139, 123, 255, 0.2);
 }
 
 .tech-icon {
     font-size: 2.5rem;
     flex-shrink: 0;
-    filter: drop-shadow(0 0 10px rgba(102, 126, 234, 0.5));
+    filter: drop-shadow(0 0 10px rgba(139, 123, 255, 0.5));
 }
 
 .tech-content h4 {
@@ -238,16 +317,16 @@
     bottom: 0;
     width: 2px;
     background: linear-gradient(180deg,
-            rgba(102, 126, 234, 0) 0%,
-            rgba(102, 126, 234, 0.5) 20%,
-            rgba(102, 126, 234, 0.5) 80%,
-            rgba(102, 126, 234, 0) 100%);
+            rgba(139, 123, 255, 0) 0%,
+            rgba(139, 123, 255, 0.5) 20%,
+            rgba(139, 123, 255, 0.5) 80%,
+            rgba(139, 123, 255, 0) 100%);
 }
 
 /* Future Section */
 .tech-future-section {
     padding: 100px 2rem;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1), rgba(181, 108, 255, 0.1));
 }
 
 .future-grid {
@@ -275,7 +354,7 @@
     left: 0;
     width: 100%;
     height: 4px;
-    background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+    background: linear-gradient(90deg, #9b86ff, #b56cff, #f08fe0);
     transform: translateX(-100%);
     transition: transform 0.4s ease;
 }
@@ -287,14 +366,14 @@
 .future-card:hover {
     transform: translateY(-10px);
     background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(102, 126, 234, 0.3);
-    box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+    border-color: rgba(139, 123, 255, 0.3);
+    box-shadow: 0 20px 60px rgba(139, 123, 255, 0.3);
 }
 
 .future-number {
     font-size: 3rem;
     font-weight: 900;
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: linear-gradient(135deg, #9b86ff, #b56cff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -317,7 +396,7 @@
 /* CTA Section */
 .tech-cta-section {
     padding: 100px 2rem;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(118, 75, 162, 0.15));
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.15), rgba(181, 108, 255, 0.15));
     text-align: center;
 }
 
@@ -489,7 +568,6 @@
     .back-to-top,
     .watermark,
     .particles,
-    #fireworks,
     .cta-buttons {
         display: none;
     }

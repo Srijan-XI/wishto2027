@@ -1,11 +1,11 @@
-# 🎉 New Year 2026 - Enhancement Summary
+# 🎉 New Year 2027 - Enhancement Summary
 
 ## 🚀 New Features Added
 
 ### 1. **🔮 Fortune Teller Page** (`fortune.html`)
 - **Personalized Fortune Predictions** based on name and birth month
 - **Lucky Elements Display**: Lucky number, color, and day
-- **Focus Areas**: Key areas to focus on in 2026
+- **Focus Areas**: Key areas to focus on in 2027
 - **Special Advice**: Personalized wisdom for the year ahead
 - **Beautiful Animations**: Smooth transitions and confetti celebration
 
@@ -164,7 +164,7 @@ Enhanced Features (enhanced-features.js)
 
 1. **Navigation:**
    - Click hamburger icon (📱 on mobile) to open menu
-   - Click 🔮 Fortune to see your 2026 prediction
+   - Click 🔮 Fortune to see your 2027 prediction
    - Click 🚀 2025 Tech to view tech updates
 
 2. **Music:**
@@ -196,8 +196,8 @@ Enhanced Features (enhanced-features.js)
 ## 🔒 Data Privacy
 
 All data is stored **locally** in your browser:
-- Wishes: `localStorage.wishes2026`
-- Resolutions: `localStorage.resolutions2026`
+- Wishes: `localStorage.wishes2027`
+- Resolutions: `localStorage.resolutions2027`
 - Music Preference: `localStorage.musicEnabled`
 - Theme Preference: `localStorage.theme`
 
@@ -281,7 +281,7 @@ All data is stored **locally** in your browser:
 
 ## 🎉 Conclusion
 
-Your New Year 2026 celebration site now has:
+Your New Year 2027 celebration site now has:
 - ✅ **10 major new features**
 - ✅ **5 new files**
 - ✅ **Complete mobile responsiveness**
@@ -291,4 +291,4 @@ Your New Year 2026 celebration site now has:
 - ✅ **Global reach** (world clocks)
 - ✅ **Personal touch** (fortune teller)
 
-**Enjoy celebrating 2026 with style! 🎆✨**
+**Enjoy celebrating 2027 with style! 🥂✨**

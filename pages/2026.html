@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="description"
+        content="Explore the most important events of 2026 — from the Milano Cortina Winter Olympics and the FIFA World Cup to Artemis II, global elections, climate records, and more.">
+    <title>2026 Year in Review - Events That Shaped the Year</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../favicon/favicon.png">
+    <link rel="apple-touch-icon" href="../favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/tech-styles.css">
+</head>
+
+<body>
+    <!-- Background Effects -->
+    <div class="bg-gradient"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-icon">📅</span>
+                <span class="logo-text">2026 in Review</span>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="#hero" class="nav-link active">Overview</a>
+                <a href="#world" class="nav-link">World</a>
+                <a href="#science" class="nav-link">Science</a>
+                <a href="#climate" class="nav-link">Climate</a>
+                <a href="#sports" class="nav-link">Sports</a>
+                <a href="#timeline" class="nav-link">Timeline</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="tech-hero">
+        <div class="tech-hero-content">
+            <div class="tech-hero-text">
+                <div class="hero-badge">
+                    <span class="badge-shimmer">✨ Year in Review ✨</span>
+                </div>
+                <h1 class="tech-hero-title">
+                    <span class="tech-year">2026</span>
+                    <span class="tech-headline">Year in Review</span>
+                </h1>
+                <p class="tech-hero-subtitle">A Year of Milestones, Breakthroughs & Global Change</p>
+                <div class="tech-hero-description">
+                    <p>From the Winter Olympics in Milano Cortina and a historic FIFA World Cup to Artemis II's voyage
+                        around the Moon and pivotal elections across the globe — explore the events that defined 2026.</p>
+                </div>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('world')">
+                        <span>Explore the Year</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary" onclick="window.location.href='../index.html'">
+                        <span>Back to Home</span>
+                        <span class="sparkle">🏠</span>
+                    </button>
+                </div>
+            </div>
+            <div class="tech-hero-image">
+                <div class="year-review-visual">
+                    <span class="visual-year">2026</span>
+                    <span class="visual-tagline">The Moments That Defined a Year</span>
+                    <div class="visual-highlights">
+                        <div class="visual-highlight">
+                            <span class="vh-icon">🏅</span>
+                            <span class="vh-label">Milano Cortina Winter Olympics</span>
+                        </div>
+                        <div class="visual-highlight">
+                            <span class="vh-icon">⚽</span>
+                            <span class="vh-label">Spain Win the World Cup</span>
+                        </div>
+                        <div class="visual-highlight">
+                            <span class="vh-icon">🌙</span>
+                            <span class="vh-label">Artemis II Lunar Flyby</span>
+                        </div>
+                        <div class="visual-highlight">
+                            <span class="vh-icon">🗳️</span>
+                            <span class="vh-label">A Year of Elections</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="tech-stats-section">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-value" data-target="93">0</div>
+                    <div class="stat-label">Teams at the Winter Olympics</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-target="116">0</div>
+                    <div class="stat-label">Winter Olympic Events</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-target="48">0</div>
+                    <div class="stat-label">Teams at the FIFA World Cup</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-target="4">0</div>
+                    <div class="stat-label">Astronauts on Artemis II</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- World & Politics -->
+    <section id="world" class="tech-update-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🌍 World Events & Politics</h2>
+                <p class="section-subtitle">A year of pivotal elections, conflicts, and diplomatic shifts</p>
+            </div>
+
+            <div class="tech-content-grid">
+                <div class="tech-details">
+                    <h3 class="tech-category-title">A Changing Political Landscape</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">🇻🇪</div>
+                            <div class="tech-content">
+                                <h4>Venezuela's Political Upheaval</h4>
+                                <p>On January 3, Nicolás Maduro was captured during a United States military operation.
+                                    Delcy Rodríguez was sworn in as president on January 5.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇮🇷</div>
+                            <div class="tech-content">
+                                <h4>Protests in Iran</h4>
+                                <p>Nationwide protests swept Iran in January, demanding change and challenging the
+                                    country's leadership.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇯🇵</div>
+                            <div class="tech-content">
+                                <h4>Japan's Snap Election</h4>
+                                <p>On February 8, Sanae Takaichi's Liberal Democratic Party won a supermajority in
+                                    Japan's general election.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇧🇩</div>
+                            <div class="tech-content">
+                                <h4>Bangladesh Votes</h4>
+                                <p>On February 12, the Bangladesh Nationalist Party (BNP), led by Tarique Rahman, won
+                                    the country's parliamentary election.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">💥</div>
+                            <div class="tech-content">
+                                <h4>Conflict Erupts in the Middle East</h4>
+                                <p>Pakistan bombed Kabul on February 27. A day later, the United States and Israel
+                                    launched Operation Epic Fury against Iran, killing Supreme Leader Ali Khamenei.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇮🇷</div>
+                            <div class="tech-content">
+                                <h4>Iran's New Supreme Leader</h4>
+                                <p>On March 8, Mojtaba Khamenei succeeded his father as Iran's Supreme Leader. On March
+                                    16, an airstrike struck a hospital in Kabul.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇳🇵</div>
+                            <div class="tech-content">
+                                <h4>Nepal's New Leader</h4>
+                                <p>Balendra Shah won Nepal's election on March 5, marking a major political shift in the
+                                    Himalayan nation.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇺🇸</div>
+                            <div class="tech-content">
+                                <h4>Trump–Xi Summit in Beijing</h4>
+                                <p>On May 14, US President Donald Trump and Chinese President Xi Jinping met in Beijing
+                                    for high-stakes talks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-details">
+                    <h3 class="tech-category-title">Leadership, Diplomacy & Elections</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">🕊️</div>
+                            <div class="tech-content">
+                                <h4>Ceasefire and Diplomatic Pacts</h4>
+                                <p>A ceasefire took effect on April 8, followed by the Islamabad Pact on June 17. On
+                                    July 8, Iran suspended its commitments under the agreement.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇬🇧</div>
+                            <div class="tech-content">
+                                <h4>Change of Leadership in the UK</h4>
+                                <p>Keir Starmer resigned as Prime Minister on June 22. Andy Burnham became Prime
+                                    Minister on July 20.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🗽</div>
+                            <div class="tech-content">
+                                <h4>America Marks 250 Years</h4>
+                                <p>On July 4, the United States celebrated its Semiquincentennial — 250 years since the
+                                    Declaration of Independence.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">⚖️</div>
+                            <div class="tech-content">
+                                <h4>Assad Sentenced in Absentia</h4>
+                                <p>On August 11, former Syrian president Bashar al-Assad was sentenced to death in
+                                    absentia by a Syrian court.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🚢</div>
+                            <div class="tech-content">
+                                <h4>Houthis Seize Mocha</h4>
+                                <p>Between September 10 and 13, Houthi forces seized the port city of Mocha and the Bab
+                                    al-Mandeb strait, disrupting global shipping lanes.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇸🇦</div>
+                            <div class="tech-content">
+                                <h4>Attacks on Saudi Airports</h4>
+                                <p>On October 6, attacks targeted airports in Saudi Arabia amid rising regional
+                                    tensions.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇧🇷</div>
+                            <div class="tech-content">
+                                <h4>Lula Wins a Fourth Term</h4>
+                                <p>On October 25, Luiz Inácio Lula da Silva won Brazil's presidential election, securing
+                                    a fourth term in office.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇮🇱</div>
+                            <div class="tech-content">
+                                <h4>Israel's Political Shift</h4>
+                                <p>On October 27, Benjamin Netanyahu's bloc lost its Knesset majority. On December 6,
+                                    Gadi Eisenkot claimed the mandate to form a new government.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇺🇸</div>
+                            <div class="tech-content">
+                                <h4>US Midterm Elections</h4>
+                                <p>On November 3, Democrats won control of the House of Representatives with 260 seats
+                                    and the Senate with 56 seats.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🤝</div>
+                            <div class="tech-content">
+                                <h4>Diplomacy in Abu Dhabi and Shenzhen</h4>
+                                <p>Russia–Ukraine talks were held in Abu Dhabi on November 10. On November 18–19, Trump,
+                                    Xi, and Putin met in Shenzhen.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🇪🇸</div>
+                            <div class="tech-content">
+                                <h4>Spain's Snap Election</h4>
+                                <p>On November 29, the People's Party won Spain's snap election, with Vox emerging as
+                                    kingmaker. Pedro Sánchez conceded defeat.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🌐</div>
+                            <div class="tech-content">
+                                <h4>BRICS Summit in New Delhi</h4>
+                                <p>The 18th BRICS Summit was held in New Delhi on September 12–13, bringing together
+                                    leaders from the Global South.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science, Tech & Space -->
+    <section id="science" class="tech-update-section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🚀 Science, Technology & Space</h2>
+                <p class="section-subtitle">Breakthroughs that expanded our reach beyond Earth</p>
+            </div>
+
+            <div class="tech-content-grid">
+                <div class="tech-details">
+                    <h3 class="tech-category-title">Space & Discovery</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">🌙</div>
+                            <div class="tech-content">
+                                <h4>Artemis II Circles the Moon</h4>
+                                <p>From April 1–10, NASA's Artemis II carried Reid Wiseman, Victor Glover, Christina
+                                    Koch, and Jeremy Hansen on a crewed lunar flyby. The crew conducted a seven-hour
+                                    lunar observation campaign, traveled farther from Earth than any humans before them
+                                    (surpassing Apollo 13), and splashed down on April 10.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🌑</div>
+                            <div class="tech-content">
+                                <h4>Total Solar Eclipse</h4>
+                                <p>On August 12, a total solar eclipse crossed Spain and Iceland, drawing skywatchers
+                                    from around the world.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🤖</div>
+                            <div class="tech-content">
+                                <h4>AI's Breakthrough Year</h4>
+                                <p>Artificial intelligence models made significant mathematical breakthroughs and were
+                                    linked to a new wave of cyberattacks, sparking urgent debate over AI security.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🛰️</div>
+                            <div class="tech-content">
+                                <h4>SpaceX Goes Public</h4>
+                                <p>Following SpaceX's IPO in June, Elon Musk became the first person to be verified as a
+                                    trillionaire.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-details">
+                    <h3 class="tech-category-title">Technology & Entertainment</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">🎮</div>
+                            <div class="tech-content">
+                                <h4>GTA VI Makes History</h4>
+                                <p>Grand Theft Auto VI became the largest entertainment product launch in history,
+                                    setting new records across gaming and pop culture.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🎬</div>
+                            <div class="tech-content">
+                                <h4>OpenAI Winds Down Sora</h4>
+                                <p>OpenAI announced the shutdown of its Sora app and API on March 24. The app closed on
+                                    April 26, and the API followed on September 24.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🪙</div>
+                            <div class="tech-content">
+                                <h4>Binance Hacked</h4>
+                                <p>On October 30, Binance was hacked and approximately $6.3 billion was stolen — the
+                                    largest cryptocurrency heist of its kind in history.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🏆</div>
+                            <div class="tech-content">
+                                <h4>Nobel Peace Prize</h4>
+                                <p>On October 9, Navi Pillay was awarded the Nobel Peace Prize for her lifelong work on
+                                    human rights and international justice.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earth, Climate & Disasters -->
+    <section id="climate" class="tech-update-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🌍 Earth, Climate & Disasters</h2>
+                <p class="section-subtitle">A year of record heat and devastating natural disasters</p>
+            </div>
+
+            <div class="tech-content-grid">
+                <div class="tech-details">
+                    <h3 class="tech-category-title">A Warming Planet</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">🌡️</div>
+                            <div class="tech-content">
+                                <h4>Record-Breaking Heat</h4>
+                                <p>Copernicus confirmed August 2026 as the hottest August on record. Europe also
+                                    experienced its hottest summer ever recorded.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🦠</div>
+                            <div class="tech-content">
+                                <h4>Ebola Emergency Declared</h4>
+                                <p>On May 17, the World Health Organization declared a public health emergency over an
+                                    Ebola outbreak in the Democratic Republic of the Congo and Uganda.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🌊</div>
+                            <div class="tech-content">
+                                <h4>Nepal–Tibet Floods</h4>
+                                <p>On August 26, catastrophic floods struck Nepal and Tibet. By December 3, Nepal
+                                    reported 3,915 dead or missing (4,027 total), while China reported 43 deaths.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-details">
+                    <h3 class="tech-category-title">Earthquakes, Crashes & Tragedies</h3>
+                    <div class="tech-update-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">✈️</div>
+                            <div class="tech-content">
+                                <h4>Colombian Air Force Crash</h4>
+                                <p>On March 23, a Colombian Air Force C-130 crashed, killing 69 people.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🏚️</div>
+                            <div class="tech-content">
+                                <h4>Mindanao Earthquake</h4>
+                                <p>On June 8, a magnitude 7.8 earthquake struck Mindanao in the Philippines, killing 106
+                                    people.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🌋</div>
+                            <div class="tech-content">
+                                <h4>Venezuela Twin Earthquakes</h4>
+                                <p>On June 24, twin earthquakes devastated Venezuela, leaving more than 6,500 people
+                                    dead.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🏔️</div>
+                            <div class="tech-content">
+                                <h4>Colombia Earthquake</h4>
+                                <p>On August 10, a powerful earthquake struck Colombia, adding to the year's mounting
+                                    humanitarian toll.</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🚆</div>
+                            <div class="tech-content">
+                                <h4>Spain Train Collision</h4>
+                                <p>On October 28, two high-speed trains collided in Los Yébenes, Toledo, killing 69
+                                    people and injuring hundreds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports -->
+    <section id="sports" class="tech-update-section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🏅 Sports Highlights</h2>
+                <p class="section-subtitle">A year of Olympic moments, World Cup glory, and continental games</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon">❄️</div>
+                    <h3 class="card-title">Milano Cortina 2026</h3>
+                    <p class="card-description">The Winter Olympics were held in Italy from February 6–22, featuring 93
+                        teams and 116 events. Norway topped the medal table with 18 golds and 41 total medals, followed
+                        by the United States and Italy. The Winter Paralympics followed on March 6–15.</p>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-icon">⚽</div>
+                    <h3 class="card-title">FIFA World Cup 2026</h3>
+                    <p class="card-description">Co-hosted by Canada, Mexico, and the United States from June 11 to July
+                        19, the expanded 48-team tournament ended with Spain defeating Argentina in the final to become
+                        world champions.</p>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-icon">🏴</div>
+                    <h3 class="card-title">Commonwealth Games</h3>
+                    <p class="card-description">Glasgow hosted the Commonwealth Games from July 23 to August 2, bringing
+                        together athletes from across the Commonwealth in a celebration of sport.</p>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-icon">🏯</div>
+                    <h3 class="card-title">Asian Games</h3>
+                    <p class="card-description">Aichi-Nagoya in Japan welcomed Asia's finest athletes from September 19
+                        to October 4 for the 20th Asian Games.</p>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-icon">🥇</div>
+                    <h3 class="card-title">Norway's Winter Dominance</h3>
+                    <p class="card-description">Norway continued its Winter Olympics legacy in Milano Cortina, leading
+                        the medal table with 18 gold medals and 41 medals overall.</p>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-icon">🌏</div>
+                    <h3 class="card-title">A Global Sporting Calendar</h3>
+                    <p class="card-description">From the snowy slopes of Italy to the football stadiums of North America
+                        and the arenas of Japan, 2026 connected fans across every continent.</p>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="tech-update-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">📅 2026 at a Glance</h2>
+                <p class="section-subtitle">Key moments from a historic year</p>
+            </div>
+
+            <div class="tech-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">January 3–5</div>
+                        <h3 class="timeline-title">Venezuela's Leadership Changes</h3>
+                        <p class="timeline-desc">Nicolás Maduro is captured during a US military operation, and Delcy
+                            Rodríguez is sworn in as president.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">February 6–22</div>
+                        <h3 class="timeline-title">Milano Cortina Winter Olympics</h3>
+                        <p class="timeline-desc">Italy hosts 93 teams and 116 events; Norway tops the medal table with
+                            18 golds and 41 total medals.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">February 28</div>
+                        <h3 class="timeline-title">Operation Epic Fury</h3>
+                        <p class="timeline-desc">The United States and Israel strike Iran, killing Supreme Leader Ali
+                            Khamenei. Mojtaba Khamenei succeeds him on March 8.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">April 1–10</div>
+                        <h3 class="timeline-title">Artemis II Moon Mission</h3>
+                        <p class="timeline-desc">Four astronauts fly around the Moon, traveling farther from Earth than
+                            any humans in history, before splashing down on April 10.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">May 17</div>
+                        <h3 class="timeline-title">Ebola Emergency in DR Congo & Uganda</h3>
+                        <p class="timeline-desc">The WHO declares a public health emergency over an Ebola outbreak in
+                            central Africa.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">June 11 – July 19</div>
+                        <h3 class="timeline-title">FIFA World Cup 2026</h3>
+                        <p class="timeline-desc">Canada, Mexico, and the United States co-host the tournament; Spain
+                            defeat Argentina in the final.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">July 4</div>
+                        <h3 class="timeline-title">America's 250th Anniversary</h3>
+                        <p class="timeline-desc">The United States celebrates its Semiquincentennial.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">July 20</div>
+                        <h3 class="timeline-title">Andy Burnham Becomes UK Prime Minister</h3>
+                        <p class="timeline-desc">Following Keir Starmer's resignation on June 22, Andy Burnham takes
+                            office as Prime Minister.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">August 12</div>
+                        <h3 class="timeline-title">Total Solar Eclipse</h3>
+                        <p class="timeline-desc">A total solar eclipse is visible across Spain and Iceland.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 9</div>
+                        <h3 class="timeline-title">Navi Pillay Wins Nobel Peace Prize</h3>
+                        <p class="timeline-desc">The human rights lawyer and former UN commissioner is honored for her
+                            work on international justice.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">November 3</div>
+                        <h3 class="timeline-title">US Midterm Elections</h3>
+                        <p class="timeline-desc">Democrats win the House with 260 seats and the Senate with 56 seats.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">November 29</div>
+                        <h3 class="timeline-title">Spain's Snap Election</h3>
+                        <p class="timeline-desc">The People's Party wins, Vox becomes kingmaker, and Pedro Sánchez
+                            concedes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="tech-cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Looking Ahead to 2027</h2>
+                <p>Explore more New Year features and celebrate the year to come</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="window.location.href='../index.html'">
+                        <span>Back to Home</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary" onclick="window.location.href='2025.html'">
+                        <span>Visit 2025 Tech</span>
+                        <span class="sparkle">🚀</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <!-- Watermark -->
+    <div class="watermark">
+        <div class="watermark-content">
+            <span class="watermark-icon">✨</span>
+            <span class="watermark-text">created by <span class="watermark-author">srijan-xi</span></span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <p class="footer-main">2026 Year in Review</p>
+                <p class="footer-sub">Celebrating the moments that defined a historic year</p>
+            </div>
+            <div class="footer-social">
+                <div class="social-icon">🏅</div>
+                <div class="social-icon">⚽</div>
+                <div class="social-icon">🌙</div>
+                <div class="social-icon">🌍</div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Year in Review. Made with ❤️ and ✨ by <span class="footer-author"><a
+                        href="https://srijanxi.netlify.app/">srijan-xi</a></span></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Modules -->
+    <script type="module" src="../js/script.js"></script>
+
+    <!-- Page-specific enhancement script -->
+    <script>
+        // Smooth scroll to section
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Navbar scroll effect and active link highlighting
+        function initNavbar() {
+            const navbar = document.querySelector('.navbar');
+            if (!navbar) return;
+
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 100) {
+                    navbar.style.background = 'rgba(10, 10, 15, 0.95)';
+                    navbar.style.backdropFilter = 'blur(20px)';
+                } else {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.05)';
+                    navbar.style.backdropFilter = 'blur(20px)';
+                }
+            });
+
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (window.pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        // Intersection Observer for animations
+        function initAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.tech-item, .feature-card, .timeline-item, .future-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'all 0.6s ease';
+                observer.observe(el);
+            });
+        }
+
+        // Initialize page-specific enhancements when DOM is ready
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavbar();
+            initAnimations();
+        });
+    </script>
+</body>
+
+</html>

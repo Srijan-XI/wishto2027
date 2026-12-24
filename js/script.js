@@ -1,6 +1,6 @@
 // ===== MAIN APPLICATION =====
 // Import modules
-import { initParticles, initFireworks, startCelebration } from './animations.js';
+import { initParticles } from './animations.js';
 import { initCountdown, initStats } from './countdown.js';
 import {
     initWishes,
@@ -16,12 +16,13 @@ import {
     initMusicToggle,
     initThemeToggle,
     initWishesStorage,
-    initResolutionsStorage
+    initResolutionsStorage,
+    generateRandomResolution
 } from './enhanced-features.js';
 
 // ===== INITIALIZATION =====
 document.addEventListener('DOMContentLoaded', () => {
-    console.log('%c🎉 Welcome to 2026! 🎉', 'font-size: 30px; color: #667eea; font-weight: bold;');
+    console.log('%c🎉 Welcome to 2027! 🎉', 'font-size: 30px; color: #667eea; font-weight: bold;');
     console.log('%cInitializing application...', 'font-size: 14px; color: #00f2fe;');
 
     // Initialize core modules
@@ -30,7 +31,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollEffects();
     initWishes();
     initStats();
-    initFireworks();
     initQuotesCarousel();
     initResolutionTrackers();
     initContactForm();
@@ -63,7 +63,7 @@ function initScrollEffects() {
                 navLinks.forEach(l => l.classList.remove('active'));
                 link.classList.add('active');
             }
-            // External links (like 2025.html) will work normally
+            // External links (like pages/2026.html) will work normally
         });
     });
 
@@ -120,19 +120,6 @@ function updateNavbarOnScroll() {
     }
 }
 
-// ===== EASTER EGG =====
-let clickCount = 0;
-const heroTitle = document.querySelector('.hero-title');
-if (heroTitle) {
-    heroTitle.addEventListener('click', () => {
-        clickCount++;
-        if (clickCount >= 3) {
-            startCelebration();
-            clickCount = 0;
-        }
-    });
-}
-
 // ===== MOBILE OPTIMIZATIONS =====
 // Prevent double-tap zoom on buttons
 document.addEventListener('touchend', (e) => {
@@ -165,8 +152,8 @@ if ('vibrate' in navigator) {
 // ===== GLOBAL FUNCTIONS =====
 // Make functions available globally for inline onclick handlers
 window.scrollToSection = scrollToSection;
-window.startCelebration = startCelebration;
 window.changeQuote = changeQuote;
+window.generateRandomResolution = generateRandomResolution;
 
 // ===== VISIT TO 2025 TECH FUNCTION =====
 window.visitTo2025Tech = function () {
@@ -201,7 +188,7 @@ window.visitTo2025Tech = function () {
 
             // Navigate to 2025 Tech page after animation
             setTimeout(() => {
-                window.location.href = '2025.html';
+                window.location.href = 'pages/2025.html';
             }, 500);// 500ms delay for smooth animation
         }
     }, 500);// 500ms delay for smooth animation

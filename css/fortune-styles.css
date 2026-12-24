@@ -15,7 +15,7 @@
 .section-title {
     font-size: clamp(2rem, 4vw, 3rem);
     font-family: 'Playfair Display', serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -42,7 +42,7 @@
 .badge-shimmer {
     font-size: 1rem;
     font-weight: 600;
-    background: linear-gradient(90deg, #667eea, #f093fb, #667eea);
+    background: linear-gradient(90deg, #9b86ff, #f08fe0, #9b86ff);
     background-size: 200% 100%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -74,7 +74,7 @@
 .fortune-title {
     font-size: clamp(2.5rem, 5vw, 4rem);
     font-family: 'Playfair Display', serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -127,9 +127,9 @@
 .fortune-input:focus,
 .fortune-select:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: #9b86ff;
     background: rgba(255, 255, 255, 0.15);
-    box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 0 20px rgba(139, 123, 255, 0.3);
 }
 
 .fortune-select option {
@@ -215,7 +215,7 @@
 
 .lucky-item:hover {
     transform: translateY(-5px);
-    border-color: #667eea;
+    border-color: #9b86ff;
 }
 
 .lucky-label {
@@ -227,7 +227,7 @@
 .lucky-value {
     font-size: 2rem;
     font-weight: 900;
-    background: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -241,8 +241,8 @@
 }
 
 .focus-tag {
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
-    border: 2px solid rgba(102, 126, 234, 0.5);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.2) 0%, rgba(181, 108, 255, 0.2) 100%);
+    border: 2px solid rgba(139, 123, 255, 0.5);
     padding: 0.75rem 1.5rem;
     border-radius: 50px;
     color: #fff;
@@ -253,7 +253,7 @@
 
 .focus-tag:hover {
     transform: scale(1.05);
-    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 5px 15px rgba(139, 123, 255, 0.4);
 }
 
 @keyframes fadeInUp {
@@ -292,8 +292,8 @@
 
 .clock-card:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.3);
 }
 
 .clock-card .flag {
@@ -310,7 +310,7 @@
 .clock-card .time {
     font-size: 2.5rem;
     font-weight: 900;
-    color: #667eea;
+    color: #9b86ff;
     font-family: 'Courier New', monospace;
     margin: 1.5rem 0;
 }
@@ -329,7 +329,7 @@
 }
 
 .status.celebrating {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     color: #fff;
     animation: pulse 1.5s infinite;
 }
@@ -344,12 +344,12 @@
     0%,
     100% {
         transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+        box-shadow: 0 0 0 0 rgba(139, 123, 255, 0.7);
     }
 
     50% {
         transform: scale(1.05);
-        box-shadow: 0 0 20px 10px rgba(102, 126, 234, 0);
+        box-shadow: 0 0 20px 10px rgba(139, 123, 255, 0);
     }
 }
 
@@ -396,7 +396,7 @@
 .mega-title {
     font-size: clamp(2.5rem, 6vw, 5rem);
     font-family: 'Playfair Display', serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 50%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -433,14 +433,14 @@
 
 .intro-stat:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.3);
 }
 
 .stat-number {
     font-size: 3rem;
     font-weight: 900;
-    background: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -485,7 +485,7 @@
 .fortune-title {
     font-size: clamp(2.5rem, 5vw, 4rem);
     font-family: 'Playfair Display', serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -538,9 +538,9 @@
 .fortune-input:focus,
 .fortune-select:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: #9b86ff;
     background: rgba(255, 255, 255, 0.15);
-    box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 0 20px rgba(139, 123, 255, 0.3);
 }
 
 .fortune-select option {
@@ -626,7 +626,7 @@
 
 .lucky-item:hover {
     transform: translateY(-5px);
-    border-color: #667eea;
+    border-color: #9b86ff;
 }
 
 .lucky-label {
@@ -638,7 +638,7 @@
 .lucky-value {
     font-size: 2rem;
     font-weight: 900;
-    background: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -652,8 +652,8 @@
 }
 
 .focus-tag {
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
-    border: 2px solid rgba(102, 126, 234, 0.5);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.2) 0%, rgba(181, 108, 255, 0.2) 100%);
+    border: 2px solid rgba(139, 123, 255, 0.5);
     padding: 0.75rem 1.5rem;
     border-radius: 50px;
     color: #fff;
@@ -664,7 +664,7 @@
 
 .focus-tag:hover {
     transform: scale(1.05);
-    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 5px 15px rgba(139, 123, 255, 0.4);
 }
 
 @keyframes fadeInUp {
@@ -703,8 +703,8 @@
 
 .clock-card:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.3);
 }
 
 .clock-card .flag {
@@ -721,7 +721,7 @@
 .clock-card .time {
     font-size: 2.5rem;
     font-weight: 900;
-    color: #667eea;
+    color: #9b86ff;
     font-family: 'Courier New', monospace;
     margin: 1.5rem 0;
 }
@@ -740,7 +740,7 @@
 }
 
 .status.celebrating {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     color: #fff;
     animation: pulse 1.5s infinite;
 }
@@ -755,12 +755,12 @@
     0%,
     100% {
         transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+        box-shadow: 0 0 0 0 rgba(139, 123, 255, 0.7);
     }
 
     50% {
         transform: scale(1.05);
-        box-shadow: 0 0 20px 10px rgba(102, 126, 234, 0);
+        box-shadow: 0 0 20px 10px rgba(139, 123, 255, 0);
     }
 }
 
@@ -807,7 +807,7 @@
 .mega-title {
     font-size: clamp(2.5rem, 6vw, 5rem);
     font-family: 'Playfair Display', serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 50%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -844,14 +844,14 @@
 
 .intro-stat:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.3);
 }
 
 .stat-number {
     font-size: 3rem;
     font-weight: 900;
-    background: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #f08fe0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -895,7 +895,7 @@
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, #667eea, #764ba2);
+    background: linear-gradient(90deg, #9b86ff, #b56cff);
     border-radius: 24px 24px 0 0;
     opacity: 0;
     transition: opacity 0.4s ease;
@@ -907,15 +907,15 @@
 
 .step-card:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.3);
 }
 
 .step-number {
     position: absolute;
     top: -15px;
     right: 20px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #9b86ff 0%, #b56cff 100%);
     color: white;
     width: 50px;
     height: 50px;
@@ -925,7 +925,7 @@
     justify-content: center;
     font-weight: 900;
     font-size: 1.5rem;
-    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.5);
+    box-shadow: 0 5px 15px rgba(139, 123, 255, 0.5);
 }
 
 .step-icon {
@@ -968,8 +968,8 @@
 
 .feature-showcase-card:hover {
     transform: translateY(-8px);
-    border-color: #667eea;
-    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 15px 40px rgba(139, 123, 255, 0.3);
 }
 
 .feature-icon {
@@ -1015,14 +1015,14 @@
 
 .zodiac-card:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.4);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.4);
 }
 
 .zodiac-icon {
     font-size: 4rem;
     margin-bottom: 1rem;
-    filter: drop-shadow(0 5px 15px rgba(102, 126, 234, 0.5));
+    filter: drop-shadow(0 5px 15px rgba(139, 123, 255, 0.5));
 }
 
 .zodiac-card h3 {
@@ -1077,7 +1077,7 @@
 .celebration-facts {
     margin-top: 2rem;
     padding: 1.75rem;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1) 0%, rgba(181, 108, 255, 0.1) 100%);
     border-radius: 24px;
     border: 2px solid rgba(255, 255, 255, 0.1);
 }
@@ -1105,7 +1105,7 @@
 
 .fact-card:hover {
     transform: translateY(-5px);
-    border-color: #667eea;
+    border-color: #9b86ff;
 }
 
 .fact-icon {
@@ -1121,7 +1121,7 @@
 /* ===== CTA SECTION ===== */
 .fortune-cta-section {
     padding: 30px 20px;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1) 0%, rgba(181, 108, 255, 0.1) 100%);
     position: relative;
     overflow: hidden;
 }
@@ -1169,8 +1169,8 @@
 
 .feature-showcase-card:hover {
     transform: translateY(-8px);
-    border-color: #667eea;
-    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+    border-color: #9b86ff;
+    box-shadow: 0 15px 40px rgba(139, 123, 255, 0.3);
 }
 
 .feature-icon {
@@ -1233,8 +1233,8 @@
 }
 
 .fortune-section.highlight {
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
-    border-left: 4px solid #667eea;
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.15) 0%, rgba(181, 108, 255, 0.15) 100%);
+    border-left: 4px solid #9b86ff;
 }
 
 .section-intro {
@@ -1273,7 +1273,7 @@
 }
 
 .month-indicator:hover {
-    border-color: #667eea;
+    border-color: #9b86ff;
     transform: scale(1.05);
 }
 
@@ -1326,14 +1326,14 @@
 
 .zodiac-card:hover {
     transform: translateY(-10px);
-    border-color: #667eea;
-    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.4);
+    border-color: #9b86ff;
+    box-shadow: 0 20px 50px rgba(139, 123, 255, 0.4);
 }
 
 .zodiac-icon {
     font-size: 4rem;
     margin-bottom: 1rem;
-    filter: drop-shadow(0 5px 15px rgba(102, 126, 234, 0.5));
+    filter: drop-shadow(0 5px 15px rgba(139, 123, 255, 0.5));
 }
 
 .zodiac-card h3 {
@@ -1388,7 +1388,7 @@
 .celebration-facts {
     margin-top: 2.5rem;
     padding: 2rem;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1) 0%, rgba(181, 108, 255, 0.1) 100%);
     border-radius: 24px;
     border: 2px solid rgba(255, 255, 255, 0.1);
 }
@@ -1416,7 +1416,7 @@
 
 .fact-card:hover {
     transform: translateY(-5px);
-    border-color: #667eea;
+    border-color: #9b86ff;
 }
 
 .fact-icon {
@@ -1432,7 +1432,7 @@
 /* ===== CTA SECTION ===== */
 .fortune-cta-section {
     padding: 50px 20px;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(139, 123, 255, 0.1) 0%, rgba(181, 108, 255, 0.1) 100%);
     position: relative;
     overflow: hidden;
 }
@@ -1500,7 +1500,7 @@
 }
 
 .footer-links a:hover {
-    color: #667eea;
+    color: #9b86ff;
     transform: translateX(5px);
 }
 

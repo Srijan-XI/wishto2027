@@ -9,8 +9,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="theme-color" content="#0a0a0f">
     <meta name="description"
-        content="Welcome 2026 with a stunning celebration! Join us for an unforgettable New Year experience with countdown, fireworks, and more.">
-    <title>Welcome 2026 - Happy New Year</title>
+        content="Welcome 2027 with a stunning celebration! Join us for an unforgettable New Year experience with countdown, wishes, resolutions, and more.">
+    <title>Welcome 2027 - Happy New Year</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon/favicon.png">
@@ -31,14 +31,13 @@
     <!-- Background Effects -->
     <div class="bg-gradient"></div>
     <div class="particles" id="particles"></div>
-    <canvas id="fireworks"></canvas>
 
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-content">
             <div class="logo">
                 <span class="logo-icon">✨</span>
-                <span class="logo-text">New Year 2026</span>
+                <span class="logo-text">New Year 2027</span>
             </div>
 
             <!-- Mobile Hamburger -->
@@ -56,6 +55,7 @@
                 <a href="#quotes" class="nav-link">Quotes</a>
                 <a href="pages/fortune.html" class="nav-link">🔮 Fortune</a>
                 <a href="pages/2025.html" class="nav-link">🚀 2025 Tech</a>
+                <a href="pages/2026.html" class="nav-link">📅 2026 Events</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
 
@@ -84,14 +84,14 @@
                 <span class="badge-shimmer">✨ New Year Special ✨</span>
             </div>
             <h1 class="hero-title">
-                <span class="year-old" id="yearOld">2025</span>
+                <span class="year-old" id="yearOld">2026</span>
                 <span class="arrow">→</span>
-                <span class="year-new" id="yearNew">2026</span>
+                <span class="year-new" id="yearNew">2027</span>
             </h1>
             <p class="hero-subtitle">A Journey to New Beginnings</p>
             <div class="hero-description">
-                <p>Celebrate the magic of new beginnings as we bid farewell to 2025 and embrace the endless
-                    possibilities of 2026.</p>
+                <p>Celebrate the magic of new beginnings as we bid farewell to 2026 and embrace the endless
+                    possibilities of 2027.</p>
             </div>
             <div class="cta-buttons">
                 <div class="cta-row">
@@ -102,10 +102,10 @@
                                 stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
                     </button>
-                    <button class="btn btn-secondary" onclick="startCelebration()">
-                        <span>Start Fireworks</span>
-                        <span class="sparkle">🎆</span>
-                    </button>
+                    <a href="pages/2026.html" class="btn btn-secondary">
+                        <span>2026 Year in Review</span>
+                        <span class="sparkle">📅</span>
+                    </a>
                 </div>
                 <div class="cta-row cta-row-center">
                     <button class="btn btn-tech" onclick="visitTo2025Tech()">
@@ -121,7 +121,7 @@
             <div class="float-item" style="--delay: 0s; --x: 10%; --y: 20%;">🎉</div>
             <div class="float-item" style="--delay: 1s; --x: 80%; --y: 30%;">🎊</div>
             <div class="float-item" style="--delay: 2s; --x: 15%; --y: 70%;">✨</div>
-            <div class="float-item" style="--delay: 1.5s; --x: 85%; --y: 60%;">🎆</div>
+            <div class="float-item" style="--delay: 1.5s; --x: 85%; --y: 60%;">🥂</div>
             <div class="float-item" style="--delay: 0.5s; --x: 50%; --y: 80%;">🌟</div>
         </div>
     </section>
@@ -130,7 +130,7 @@
     <section id="countdown" class="countdown-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Countdown to 2026</h2>
+                <h2 class="section-title">Countdown to 2027</h2>
                 <p class="section-subtitle">Every second brings us closer to a new chapter</p>
             </div>
 
@@ -179,7 +179,7 @@
     <section id="celebration" class="celebration-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">2026 Goals & Dreams</h2>
+                <h2 class="section-title">2027 Goals & Dreams</h2>
                 <p class="section-subtitle">What will you achieve in the new year?</p>
             </div>
 
@@ -187,7 +187,7 @@
                 <div class="feature-card">
                     <div class="card-icon">🎯</div>
                     <h3 class="card-title">Set Goals</h3>
-                    <p class="card-description">Define your aspirations and create a roadmap to success in 2026.</p>
+                    <p class="card-description">Define your aspirations and create a roadmap to success in 2027.</p>
                     <div class="card-shine"></div>
                 </div>
 
@@ -228,12 +228,12 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">New Year Wishes</h2>
-                <p class="section-subtitle">Share your hopes and dreams for 2026</p>
+                <p class="section-subtitle">Share your hopes and dreams for 2027</p>
             </div>
 
             <div class="wishes-input-container">
                 <div class="wish-input-wrapper">
-                    <input type="text" id="wishInput" class="wish-input" placeholder="Write your wish for 2026...">
+                    <input type="text" id="wishInput" class="wish-input" placeholder="Write your wish for 2027...">
                     <button class="wish-submit" id="submitWish">
                         <span>Make a Wish</span>
                         <span class="wish-icon">⭐</span>
@@ -243,13 +243,13 @@
 
             <div class="wishes-display" id="wishesDisplay">
                 <div class="wish-card">
-                    <div class="wish-content">🌟 May 2026 bring you health, happiness, and success!</div>
+                    <div class="wish-content">🌟 May 2027 bring you health, happiness, and success!</div>
                 </div>
                 <div class="wish-card">
                     <div class="wish-content">✨ Wishing you a year filled with joy and prosperity!</div>
                 </div>
                 <div class="wish-card">
-                    <div class="wish-content">🎊 Here's to new adventures and beautiful memories in 2026!</div>
+                    <div class="wish-content">🎊 Here's to new adventures and beautiful memories in 2027!</div>
                 </div>
             </div>
         </div>
@@ -259,7 +259,7 @@
     <section id="resolutions" class="resolutions-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">2026 Resolutions</h2>
+                <h2 class="section-title">2027 Resolutions</h2>
                 <p class="section-subtitle">Set your goals and track your progress</p>
                 <button class="btn btn-secondary random-resolution-btn" onclick="generateRandomResolution()">
                     <span>🎲 Get Random Resolution Idea</span>
@@ -346,7 +346,7 @@
     <section id="memories" class="memories-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Memories of 2025</h2>
+                <h2 class="section-title">Memories of 2026</h2>
                 <p class="section-subtitle">Cherishing the moments that made this year special</p>
             </div>
 
@@ -387,7 +387,7 @@
                     <div class="memory-month">December</div>
                     <div class="memory-content">
                         <div class="memory-emoji">🎄</div>
-                        <p class="memory-text">Reflecting on growth and preparing for 2026</p>
+                        <p class="memory-text">Reflecting on growth and preparing for 2027</p>
                     </div>
                 </div>
             </div>
@@ -450,7 +450,7 @@
     <section id="timeline" class="timeline-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">2026 Timeline</h2>
+                <h2 class="section-title">2027 Timeline</h2>
                 <p class="section-subtitle">Mark your calendar for an amazing year ahead</p>
             </div>
 
@@ -460,14 +460,14 @@
                     <div class="timeline-content">
                         <div class="timeline-date">January 1</div>
                         <h3 class="timeline-title">New Year Begins!</h3>
-                        <p class="timeline-desc">Welcome 2026 with joy and excitement</p>
+                        <p class="timeline-desc">Welcome 2027 with joy and excitement</p>
                     </div>
                 </div>
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <div class="timeline-date">Q1 2026</div>
+                        <div class="timeline-date">Q1 2027</div>
                         <h3 class="timeline-title">First Quarter Goals</h3>
                         <p class="timeline-desc">Set the foundation for success</p>
                     </div>
@@ -485,7 +485,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <div class="timeline-date">Q4 2026</div>
+                        <div class="timeline-date">Q4 2027</div>
                         <h3 class="timeline-title">Year-End Celebration</h3>
                         <p class="timeline-desc">Celebrate accomplishments and plan ahead</p>
                     </div>
@@ -507,7 +507,7 @@
                 <div class="contact-info">
                     <h3 class="contact-info-title">Let's Connect</h3>
                     <p class="contact-info-desc">Share your New Year wishes, suggestions, or just say hello! We're here
-                        to make 2026 amazing together.</p>
+                        to make 2027 amazing together.</p>
 
                     <div class="contact-details">
                         <div class="contact-detail-item">
@@ -522,7 +522,7 @@
                             <div class="contact-icon">🌐</div>
                             <div class="contact-detail-text">
                                 <h4>Social Media</h4>
-                                <p>#NewYear2026</p>
+                                <p>#NewYear2027</p>
                             </div>
                         </div>
 
@@ -597,18 +597,18 @@
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-text">
-                <p class="footer-main">Happy New Year 2026!</p>
+                <p class="footer-main">Happy New Year 2027!</p>
                 <p class="footer-sub">May this year bring you endless joy and success</p>
             </div>
             <div class="footer-social">
                 <div class="social-icon">🎉</div>
                 <div class="social-icon">🎊</div>
                 <div class="social-icon">✨</div>
-                <div class="social-icon">🎆</div>
+                <div class="social-icon">🥂</div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 New Year Celebration. Made with ❤️ and ✨ by <span class="footer-author"><a
+            <p>&copy; 2027 New Year Celebration. Made with ❤️ and ✨ by <span class="footer-author"><a
                         href="https://srijanxi.netlify.app/">srijan-xi</a></span></p>
         </div>
     </footer>

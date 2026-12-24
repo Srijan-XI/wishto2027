@@ -7,7 +7,7 @@
 // Add to utils.js
 function saveUserData(key, value) {
     try {
-        localStorage.setItem(`ny2026_${key}`, JSON.stringify(value));
+        localStorage.setItem(`ny2027_${key}`, JSON.stringify(value));
     } catch (e) {
         console.error('Save failed:', e);
     }
@@ -15,7 +15,7 @@ function saveUserData(key, value) {
 
 function loadUserData(key) {
     try {
-        const data = localStorage.getItem(`ny2026_${key}`);
+        const data = localStorage.getItem(`ny2027_${key}`);
         return data ? JSON.parse(data) : null;
     } catch (e) {
         console.error('Load failed:', e);
@@ -41,9 +41,9 @@ savedWishes.forEach(wish => addWish(wish));
 **Create `manifest.json`:**
 ```json
 {
-    "name": "Welcome to 2026",
-    "short_name": "2026",
-    "description": "Celebrate New Year 2026 with countdown & resolutions",
+    "name": "Welcome to 2027",
+    "short_name": "2027",
+    "description": "Celebrate New Year 2027 with countdown & resolutions",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#0a0a0f",
@@ -76,7 +76,7 @@ savedWishes.forEach(wish => addWish(wish));
 
 **Create `service-worker.js`:**
 ```javascript
-const CACHE = 'ny2026-v1';
+const CACHE = 'ny2027-v1';
 const FILES = [
     '/',
     '/index.html',
@@ -117,7 +117,7 @@ if ('serviceWorker' in navigator) {
 **Add to `index.html` `<head>`:**
 ```html
 <!-- Open Graph -->
-<meta property="og:title" content="Welcome to 2026 - New Year Celebration">
+<meta property="og:title" content="Welcome to 2027 - New Year Celebration">
 <meta property="og:description" content="Celebrate the New Year with countdown, resolutions, and fireworks!">
 <meta property="og:image" content="https://yourdomain.com/og-image.jpg">
 <meta property="og:url" content="https://yourdomain.com">
@@ -125,12 +125,12 @@ if ('serviceWorker' in navigator) {
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Welcome to 2026">
+<meta name="twitter:title" content="Welcome to 2027">
 <meta name="twitter:description" content="Celebrate the New Year with countdown, resolutions, and fireworks!">
 <meta name="twitter:image" content="https://yourdomain.com/twitter-card.jpg">
 
 <!-- Additional SEO -->
-<meta name="keywords" content="new year, 2026, countdown, resolutions, celebration">
+<meta name="keywords" content="new year, 2027, countdown, resolutions, celebration">
 <meta name="author" content="srijan-xi">
 <link rel="canonical" href="https://yourdomain.com">
 ```
@@ -395,13 +395,13 @@ function updateThemeIcon(theme) {
 async function shareWish() {
     const wishes = loadUserData('wishes') || [];
     const text = wishes.length > 0 
-        ? `My 2026 wishes: ${wishes.slice(-3).join(', ')}`
-        : 'Celebrate New Year 2026 with me!';
+        ? `My 2027 wishes: ${wishes.slice(-3).join(', ')}`
+        : 'Celebrate New Year 2027 with me!';
     
     if (navigator.share) {
         try {
             await navigator.share({
-                title: 'My 2026 Wishes',
+                title: 'My 2027 Wishes',
                 text: text,
                 url: window.location.href
             });

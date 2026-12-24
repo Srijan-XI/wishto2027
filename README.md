@@ -1,13 +1,14 @@
-# 🎉 New Year 2026 - Interactive Web Experience
+# 🎉 New Year 2027 - Interactive Web Experience
 
-A stunning, feature-rich web application celebrating the arrival of 2026 with fortune telling, technology updates, and interactive New Year experiences.
+A stunning, feature-rich web application celebrating the arrival of 2027 with fortune telling, a look back at 2026, technology updates, and interactive New Year experiences.
 
 ## ✨ Project Overview
 
 This project is a comprehensive New Year celebration website featuring:
 - **Main Landing Page** - Countdown, wishes, resolutions, and celebrations
-- **Fortune Teller Page** - Personalized 2026 predictions with zodiac insights
+- **Fortune Teller Page** - Personalized 2027 predictions with zodiac insights
 - **2025 Tech Updates** - A comprehensive review of technology breakthroughs
+- **2026 Year in Review** - A comprehensive look at the important events of 2026
 
 ## 📁 Project Structure
 
@@ -21,10 +22,10 @@ New_Year/
 │   ├── enhanced-styles.css  # Enhanced features styling
 │   ├── fortune-styles.css   # Fortune page styling
 │   ├── fortune-footer.css   # Fortune page footer
-│   └── tech-styles.css      # 2025 Tech page styling
+│   └── tech-styles.css      # 2025 Tech & 2026 Year in Review styling
 ├── /js/                      # JavaScript modules
 │   ├── script.js            # Main application
-│   ├── animations.js        # Particle & fireworks animations
+│   ├── animations.js        # Particle & confetti animations
 │   ├── countdown.js         # Countdown timer logic
 │   ├── interactions.js      # User interactions
 │   ├── utils.js             # Utility functions
@@ -32,6 +33,7 @@ New_Year/
 │   └── fortune.js           # Fortune teller logic
 ├── /pages/                   # Additional HTML pages
 │   ├── fortune.html         # Fortune Teller page
+│   ├── 2026.html            # 2026 Year in Review page
 │   └── 2025.html            # 2025 Tech Updates page
 ├── /images/                  # Image assets
 │   ├── fortune_2026_logo.png
@@ -46,7 +48,7 @@ New_Year/
 ## 🚀 Features
 
 ### Main Page (index.html)
-- **Live Countdown** - Real-time countdown to New Year 2026
+- **Live Countdown** - Real-time countdown to New Year 2027
 - **Interactive Wishes** - Submit and save wishes with localStorage
 - **Resolution Tracker** - Track progress with interactive cards (+10% on click)
 - **Random Resolution Generator** - Get inspired with 20 random ideas
@@ -63,8 +65,15 @@ New_Year/
 - **Monthly Energy Forecast** - 12-month energy predictions
 - **Zodiac Predictions** - Complete predictions for all 12 signs
 - **World New Year Map** - Global celebration times (World Time API)
-- **Focus Areas** - Key areas to focus on in 2026
+- **Focus Areas** - Key areas to focus on in 2027
 - **Strategic Advice** - Personalized guidance
+
+### 2026 Year in Review Page (2026.html)
+- **World Events & Politics** - Elections, conflicts, and diplomatic shifts
+- **Science, Technology & Space** - Artemis II, the total solar eclipse, and AI milestones
+- **Earth, Climate & Disasters** - Record heat and major natural disasters
+- **Sports Highlights** - Winter Olympics, FIFA World Cup, Commonwealth & Asian Games
+- **Timeline** - Key moments from 2026 at a glance
 
 ### 2025 Tech Updates Page (2025.html)
 - **Hero Section** - Stunning tech hero with animations
@@ -73,10 +82,9 @@ New_Year/
 - **5G/6G Connectivity** - Network evolution and IoT
 - **VR/AR/Metaverse** - Extended reality advances
 - **Green Technology** - Sustainable tech innovations
-- **Future Predictions** - Looking ahead to 2026
+- **Future Predictions** - Looking ahead to 2027
 - **Animated Stats** - Counter animations on scroll
 - **Interactive Timeline** - Other major breakthroughs
-- **Confetti Celebrations** - Launch animation button
 
 ## 🎨 Design Features
 
@@ -108,8 +116,8 @@ New_Year/
    - Double-click `index.html`, or
    - Use Live Server extension in VS Code
 
-### File Protocol Note
-All JavaScript modules work with the `file://` protocol. No server required!
+### Local Server Note
+Serve the project over a local HTTP server (for example, the VS Code Live Server extension) so that ES modules load correctly.
 
 ### CDN Dependencies
 - Canvas Confetti: Automatically loaded from CDN
@@ -219,7 +227,7 @@ This project is open source and available for personal and educational use.
 
 ## 🎉 Version
 
-**Version 2.0.0** - December 30, 2025
+**Version 3.0.0** - December 24, 2026
 
 ## 📝 Changelog
 
@@ -232,18 +240,19 @@ See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 - World Time API for accurate timezone data
 - AI-generated images for 2025 Tech page
 
-## � Getting Started
+## 🚀 Getting Started
 
 1. Open `index.html` in your browser
 2. Explore the main page features
-3. Click "🔮 Fortune" to get your 2026 prediction
-4. Click "🚀 2025 Tech" to review technology updates
-5. Submit wishes and resolutions
-6. Toggle theme and music as desired
-7. Enjoy the New Year celebration! 🎊
+3. Click "🔮 Fortune" to get your 2027 prediction
+4. Click "📅 2026 Events" to explore the 2026 year in review
+5. Click "🚀 2025 Tech" to review technology updates
+6. Submit wishes and resolutions
+7. Toggle theme and music as desired
+8. Enjoy the New Year celebration! 🎊
 
 ---
 
-**Made with ❤️ for celebrating the amazing year 2026!** ✨🎉
+**Made with ❤️ for celebrating the amazing year 2027!** ✨🎉
 
 *May your year be filled with joy, success, and endless possibilities!*

@@ -132,7 +132,7 @@ export function initWishesStorage() {
         };
 
         wishes.push(newWish);
-        localStorage.setItem('wishes2026', JSON.stringify(wishes));
+        localStorage.setItem('wishes2027', JSON.stringify(wishes));
 
         // Add to display
         addWishToDisplay(newWish);
@@ -188,7 +188,7 @@ export function initWishesStorage() {
     function deleteWish(wishId) {
         const wishes = getWishesFromStorage();
         const filtered = wishes.filter(w => w.id !== wishId);
-        localStorage.setItem('wishes2026', JSON.stringify(filtered));
+        localStorage.setItem('wishes2027', JSON.stringify(filtered));
 
         const wishCard = document.querySelector(`[data-wish-id="${wishId}"]`);
         if (wishCard) {
@@ -199,7 +199,7 @@ export function initWishesStorage() {
 
     function getWishesFromStorage() {
         try {
-            return JSON.parse(localStorage.getItem('wishes2026') || '[]');
+            return JSON.parse(localStorage.getItem('wishes2027') || '[]');
         } catch {
             return [];
         }
@@ -243,7 +243,7 @@ export function initResolutionsStorage() {
         if (current > 100) current = 0; // Reset if over 100
 
         progress[index] = current;
-        localStorage.setItem('resolutions2026', JSON.stringify(progress));
+        localStorage.setItem('resolutions2027', JSON.stringify(progress));
 
         // Update UI
         if (progressBar) progressBar.style.width = `${current}%`;
@@ -264,7 +264,7 @@ export function initResolutionsStorage() {
 
     function getResolutionProgress() {
         try {
-            return JSON.parse(localStorage.getItem('resolutions2026') || '{}');
+            return JSON.parse(localStorage.getItem('resolutions2027') || '{}');
         } catch {
             return {};
         }
@@ -274,7 +274,7 @@ export function initResolutionsStorage() {
 // ===== RANDOM RESOLUTION GENERATOR =====
 const resolutionIdeas = [
     { title: "Learn a New Language", icon: "🌍", desc: "Master Spanish, Japanese, or another language" },
-    { title: "Read 52 Books", icon: "📚", desc: "One book every week throughout 2026" },
+    { title: "Read 52 Books", icon: "📚", desc: "One book every week throughout 2027" },
     { title: "Run a Marathon", icon: "🏃", desc: "Train and complete a 26.2 mile race" },
     { title: "Learn to Code", icon: "💻", desc: "Master Python, JavaScript or another language" },
     { title: "Start a Side Business", icon: "💼", desc: "Turn your passion into profit" },

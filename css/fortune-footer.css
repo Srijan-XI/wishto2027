@@ -55,7 +55,7 @@
 }
 
 .footer-links a:hover {
-    color: #667eea;
+    color: #9b86ff;
     transform: translateX(5px);
 }
 
@@ -88,9 +88,9 @@
 
 .social-icon:hover {
     transform: translateY(-5px) rotate(360deg);
-    border-color: #667eea;
-    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
-    background: rgba(102, 126, 234, 0.2);
+    border-color: #9b86ff;
+    box-shadow: 0 10px 30px rgba(139, 123, 255, 0.4);
+    background: rgba(139, 123, 255, 0.2);
 }
 
 .footer-bottom {
@@ -107,14 +107,14 @@
 }
 
 .footer-author a {
-    color: #667eea;
+    color: #9b86ff;
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
 }
 
 .footer-author a:hover {
-    color: #f093fb;
+    color: #f08fe0;
     text-decoration: underline;
 }
 

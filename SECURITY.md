@@ -2,7 +2,7 @@
 
 ## Overview
 
-The New Year 2026 application implements comprehensive input sanitization and security measures to protect against common web vulnerabilities, particularly XSS (Cross-Site Scripting) attacks.
+The New Year 2027 application implements comprehensive input sanitization and security measures to protect against common web vulnerabilities, particularly XSS (Cross-Site Scripting) attacks.
 
 ---
 

@@ -1,4 +1,4 @@
-# New Year 2026 - Modular JavaScript Structure
+# New Year 2027 - Modular JavaScript Structure
 
 ## 📁 Project Structure
 
@@ -47,17 +47,12 @@ New_Year/
 
 **Key Features:**
 - Particle system initialization
-- Fireworks canvas animation
 - Confetti effects
 - Celebration particles
 - Resolution completion effects
 
 **Exported Functions:**
 - `initParticles()` - Create background particle effect
-- `initFireworks()` - Setup fireworks canvas
-- `startCelebration()` - Launch fireworks
-- `launchFireworks()` - Start fireworks animation
-- `stopFireworks()` - Stop fireworks animation
 - `createConfetti(element)` - Create confetti at element
 - `createResolutionCelebration(element)` - Resolution completion effect
 
@@ -65,7 +60,7 @@ New_Year/
 **Purpose:** New Year countdown timer and statistics
 
 **Key Features:**
-- Real-time countdown to 2026
+- Real-time countdown to 2027
 - Year progress tracker
 - Animated countdown values
 - Statistics counter animation
@@ -245,7 +240,7 @@ Potential enhancements:
 
 ## 👨‍💻 Created By
 
-**srijan-xi** - Premium New Year 2026 Experience
+**srijan-xi** - Premium New Year 2027 Experience
 
 ---
 

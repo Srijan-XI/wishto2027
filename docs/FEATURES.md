@@ -1,4 +1,4 @@
-# 🎉 New Year 2026 - Complete Feature Summary
+# 🎉 New Year 2027 - Complete Feature Summary
 
 ## 📋 Project Status: **PRODUCTION READY** ✅
 
@@ -39,13 +39,13 @@ New_Year/
 - ✅ Vibrant gradient color scheme
 - ✅ Smooth CSS animations
 - ✅ Particle background system
-- ✅ Interactive fireworks (Canvas API)
+- ✅ Confetti celebrations & resolution effects
 - ✅ Floating elements
 - ✅ Responsive design (mobile, tablet, desktop)
 - ✅ Dark theme optimized
 
 ### ⏰ Countdown & Progress
-- ✅ Real-time countdown to Jan 1, 2026
+- ✅ Real-time countdown to Jan 1, 2027
 - ✅ Days, hours, minutes, seconds display
 - ✅ Animated counter values
 - ✅ Year progress bar
@@ -61,8 +61,8 @@ New_Year/
 - ✅ Quotes carousel (4 quotes)
 - ✅ Auto-rotation (5s intervals)
 - ✅ Swipe support on mobile
-- ✅ 2025 memories gallery (5 months)
-- ✅ 2026 timeline (4 milestones)
+- ✅ 2026 memories gallery (5 months)
+- ✅ 2027 timeline (4 milestones)
 
 ### 📞 Contact & Forms
 - ✅ Contact form with validation
@@ -108,14 +108,13 @@ New_Year/
 - ✅ Lazy animations (Intersection Observer)
 - ✅ GPU-accelerated transforms
 - ✅ ES6 modules (tree-shaking ready)
-- ✅ Optimized fireworks rendering
+- ✅ Optimized confetti rendering
 
 ### 🎮 User Experience
 - ✅ Back to top button
 - ✅ Smooth page transitions
 - ✅ Hover effects
 - ✅ Loading animations
-- ✅ Easter eggs (triple-click year)
 - ✅ Temporary notifications
 - ✅ Visual feedback
 
@@ -190,7 +189,7 @@ sanitizeInput("Hello <b>World</b>") → "Hello &lt;b&gt;World&lt;/b&gt;"
 - [x] Resolutions update on click
 - [x] Quotes carousel rotates
 - [x] Contact form validates
-- [x] Fireworks launch
+- [x] Confetti celebrations
 - [x] Back to top works
 
 ### Security Tests
@@ -315,7 +314,7 @@ This project demonstrates:
 
 ## 🎊 Conclusion
 
-The **New Year 2026** project is a **production-ready**, **secure**, and **feature-rich** web application that showcases modern web development best practices.
+The **New Year 2027** project is a **production-ready**, **secure**, and **feature-rich** web application that showcases modern web development best practices.
 
 ### Key Achievements
 ✅ **Modular Architecture** - Clean, maintainable codebase  
@@ -335,7 +334,7 @@ The **New Year 2026** project is a **production-ready**, **secure**, and **featu
 
 ---
 
-**🎉 Happy New Year 2026! 🎉**
+**🎉 Happy New Year 2027! 🎉**
 
 *Created with ❤️ and ✨ by srijan-xi*  
 *Last Updated: December 17, 2025*

@@ -45,7 +45,7 @@ When opening HTML files directly (`file://` protocol), browsers block:
 
 With a local server (`http://localhost`):
 - ✓ All JavaScript modules work
-- ✓ Particles and fireworks animate
+- ✓ Particles and confetti animate
 - ✓ Full interactive features
 - ✓ Proper font rendering
 - ✓ Optimal performance
@@ -59,15 +59,14 @@ Even without a server (opening `index.html` directly):
 - ✓ Most styling and animations
 - ✓ Smooth scrolling (2025.html has fallback)
 - ✗ Particle effects (requires module loading)
-- ✗ Fireworks canvas (requires module loading)
 
 ## Testing
 
 After starting the server, verify:
 1. Navigate to `http://localhost:8000`
-2. Click "🚀 2025 Tech" in navigation
-3. Test "Explore Updates" button (should scroll)
-4. Test "Launch Animation" button (fireworks)
+2. Click "📅 2026 Events" in navigation and review the 2026 timeline
+3. Click "🚀 2025 Tech" in navigation
+4. Test "Explore Updates" button (should scroll)
 5. Test "Back to Home" button
 6. Check console for errors (F12)
 
